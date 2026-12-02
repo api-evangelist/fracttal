@@ -64,5 +64,125 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Fracttal is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://equityzen.com/company/fracttal
+Fracttal provides an AI‑powered Computerized Maintenance Management System (CMMS) that helps organizations automate, monitor, and optimize asset maintenance. The platform integrates IoT sensors, predictive analytics, and workflow automation to reduce downtime, improve asset availability, and ensure regulatory compliance across industries such as manufacturing, food & beverage, energy, and healthcare. It offers modules for work order management, inventory control, preventive maintenance scheduling, and real‑time dashboards, serving thousands of companies in over 60 countries.
+
+**Areas:** Company · Maintenance · AI · IoT · AssetManagement
+
+## Fracttal on APIs.io
+
+Everything profiled for Fracttal is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fracttal/](https://apis.io/providers/fracttal/)** — or go straight to one of the APIs or properties below.
+
+### APIs (15)
+
+- [Fracttal API](https://apis.io/apis/fracttal/fracttal-api/) — Fracttal provides a CMMS API documented on their website, but no public machine‑readable contract could be retrieved.
+- [Fracttal Activos API](https://apis.io/apis/fracttal/fracttal-activos-api/) — The Activos API from Fracttal, for activos.
+- [Fracttal Almacenes API](https://apis.io/apis/fracttal/fracttal-almacenes-api/) — The Almacenes API from Fracttal, for almacenes.
+- [Fracttal Compañía API](https://apis.io/apis/fracttal/fracttal-compania-api/) — The Compañía API from Fracttal, for compañía.
+- [Fracttal Estadistica De Ejecucion De Un Dag API](https://apis.io/apis/fracttal/fracttal-estadistica-de-ejecucion-de-un-dag-api/) — The Estadistica De Ejecucion De Un Dag API from Fracttal, for estadistica de ejecucion de un dag.
+- [Fracttal Medidores API](https://apis.io/apis/fracttal/fracttal-medidores-api/) — The Medidores API from Fracttal, for medidores.
+- [Fracttal New Endpoint 1 API](https://apis.io/apis/fracttal/fracttal-new-endpoint-1-api/) — The New Endpoint 1 API from Fracttal, for new endpoint 1.
+- [Fracttal Órdenes de trabajo API](https://apis.io/apis/fracttal/fracttal-ordenes-de-trabajo-api/) — The Órdenes de trabajo API from Fracttal, for órdenes de trabajo.
+- [Fracttal Presupuesto API](https://apis.io/apis/fracttal/fracttal-presupuesto-api/) — The Presupuesto API from Fracttal, for presupuesto.
+- [Fracttal Recursos humanos API](https://apis.io/apis/fracttal/fracttal-recursos-humanos-api/) — The Recursos humanos API from Fracttal, for recursos humanos.
+- [Fracttal Solicitudes de material API](https://apis.io/apis/fracttal/fracttal-solicitudes-de-material-api/) — The Solicitudes de material API from Fracttal, for solicitudes de material.
+- [Fracttal Solicitudes de trabajo API](https://apis.io/apis/fracttal/fracttal-solicitudes-de-trabajo-api/) — The Solicitudes de trabajo API from Fracttal, for solicitudes de trabajo.
+- [Fracttal Tareas API](https://apis.io/apis/fracttal/fracttal-tareas-api/) — The Tareas API from Fracttal, for tareas.
+- [Fracttal Terceros API](https://apis.io/apis/fracttal/fracttal-terceros-api/) — The Terceros API from Fracttal, for terceros.
+- [Fracttal Transversal API](https://apis.io/apis/fracttal/fracttal-transversal-api/) — The Transversal API from Fracttal, for transversal.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Fracttal Agentic Access](https://apis.io/agentic-access/fracttal/fracttal-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Fracttal API Rules](https://apis.io/rules/fracttal/fracttal-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Fracttal Authentication](https://apis.io/security/fracttal/fracttal-authentication/)
+- [Fracttal Domain Security](https://apis.io/security/fracttal/fracttal-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.fracttal.com)
+- [Documentation](https://dev.fracttal.com/)
+- [API reference](https://api.fracttal.com/reference)
+- [Support](https://help.fracttal.com/hc/es-es)
+- [Changelog](https://api.fracttal.com/changelog)
+- [Blog](https://www.fracttal.com/fr/blog)
+- [Terms of service](https://www.fracttal.com/es/aviso-legal)
+- [Privacy policy](https://www.fracttal.com/en/privacy-policy)
+- [Status](https://status.fracttal.com/)
+
+## API Evangelist rating
+
+**Kin Score 45.6** — developing · rubric 0.30.0 · scored 2026-12-02
+
+| Facet | Score |
+|---|---|
+| Discoverability | 69.6 |
+| Contract quality | 53.2 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 42.1 |
+| Access clarity | 17.0 |
+
+**Agent readiness 47.2** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fracttal/](https://apis.io/providers/fracttal/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Fracttal: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/fracttal/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
